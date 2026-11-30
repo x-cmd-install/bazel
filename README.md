@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,153 · **Forks**: 4,700 · **Open issues**: 17,661 · **Contributors**: 1,157
+- **Stars**: 26,159 · **Forks**: 4,701 · **Open issues**: 17,662 · **Contributors**: 1,157
 
 ## Totals (cumulative)
 
-- **Releases**: 299 · **Merged PRs**: 3088 · **Open PRs**: 594 · **Closed issues**: 16078 · **Open issues**: 1583 · **Commits**: 48300
+- **Releases**: 299 · **Merged PRs**: 3090 · **Open PRs**: 584 · **Closed issues**: 16078 · **Open issues**: 1584 · **Commits**: 48300
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 111 | 198 | 102 | 151 | 404 |
-| last60d | 2026-09-30 | 26 | 307 | 340 | 330 | 258 | 858 |
-| 90d | 2026-08-31 | 33 | 376 | 400 | 433 | 292 | 1341 |
-| last180d | 2026-06-02 | 41 | 591 | 474 | 808 | 349 | 2204 |
-| 360d | 2025-12-04 | 70 | 931 | 542 | 1455 | 452 | 3387 |
-| last720d | 2024-12-09 | 100 | 1473 | 580 | 2665 | 707 | 6561 |
+| 30d | 2026-10-31 | 13 | 112 | 194 | 102 | 151 | 404 |
+| last60d | 2026-10-01 | 26 | 307 | 328 | 325 | 257 | 858 |
+| 90d | 2026-09-01 | 32 | 372 | 389 | 431 | 292 | 1341 |
+| last180d | 2026-06-03 | 41 | 588 | 463 | 805 | 350 | 2204 |
+| 360d | 2025-12-05 | 70 | 929 | 532 | 1448 | 453 | 3387 |
+| last720d | 2024-12-10 | 100 | 1472 | 570 | 2643 | 707 | 6548 |
 
 ## Release assets
 
@@ -151,4 +151,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:43:52Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:54Z._
