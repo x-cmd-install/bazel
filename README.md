@@ -14,13 +14,13 @@ x install bazel
 
 ## Code insight
 
-Total: **1,257,554** lines of code across **7423** files in the top 5 languages.
+Total: **1,259,193** lines of code across **7422** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,048,184 | 252,300 | 156,407 | 5906 |
-| Sh | 84,297 | 13,590 | 15,736 | 311 |
-| Cpp | 39,097 | 7,392 | 6,013 | 203 |
+| Java | 1,049,082 | 252,273 | 156,459 | 5905 |
+| Sh | 84,380 | 13,601 | 15,748 | 311 |
+| Cpp | 39,123 | 7,392 | 6,014 | 203 |
 | Svg | 36,688 | 4,396 | 2,162 | 910 |
 | Python | 28,591 | 2,909 | 3,235 | 93 |
 
@@ -30,8 +30,8 @@ Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **CI-Tests** (-1/10) — no pull request found
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `9.3.3` (2026-11-19)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 26,164 · **Forks**: 4,707 · **Open issues**: 17,696 · **Contributors**: 1,157
+- **Stars**: 26,168 · **Forks**: 4,708 · **Open issues**: 17,712 · **Contributors**: 1,159
 
 ## Totals (cumulative)
 
-- **Releases**: 299 · **Merged PRs**: 3111 · **Open PRs**: 594 · **Closed issues**: 16108 · **Open issues**: 1588 · **Commits**: 48379
+- **Releases**: 299 · **Merged PRs**: 3118 · **Open PRs**: 591 · **Closed issues**: 16124 · **Open issues**: 1588 · **Commits**: 48403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 13 | 125 | 204 | 108 | 162 | 483 |
-| last60d | 2026-10-03 | 25 | 327 | 326 | 328 | 261 | 937 |
-| 90d | 2026-09-03 | 32 | 380 | 400 | 451 | 301 | 1420 |
-| last180d | 2026-06-05 | 40 | 609 | 474 | 825 | 357 | 2283 |
-| 360d | 2025-12-07 | 70 | 950 | 541 | 1473 | 461 | 3466 |
-| last720d | 2024-12-12 | 100 | 1488 | 580 | 2652 | 712 | 6603 |
+| 30d | 2026-11-04 | 12 | 114 | 207 | 96 | 162 | 507 |
+| last60d | 2026-10-05 | 25 | 334 | 317 | 330 | 262 | 961 |
+| 90d | 2026-09-05 | 32 | 383 | 393 | 457 | 303 | 1444 |
+| last180d | 2026-06-07 | 40 | 615 | 471 | 834 | 360 | 2307 |
+| 360d | 2025-12-09 | 70 | 946 | 537 | 1481 | 463 | 3490 |
+| last720d | 2024-12-14 | 100 | 1493 | 577 | 2652 | 711 | 6613 |
 
 ## Release assets
 
@@ -142,6 +142,19 @@ Lowest-scoring checks:
 | [bazel_nojdk-9.3.3-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.3.3-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **100** distros on [repology.org](https://repology.org/project/bazel). **20** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `9.3.3` | ✅ latest |
+| Homebrew | `9.3.3` | ✅ latest |
+| Nix unstable | `7.6.0` | 🪦 legacy |
+| Void | `8.3.1` | ⚠️ outdated |
+| Alpine edge | `9.3.3` | ✅ latest |
+| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bazel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -151,4 +164,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:42:30Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:54:36Z._

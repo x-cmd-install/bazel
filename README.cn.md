@@ -14,13 +14,13 @@ x install bazel
 
 ## 代码洞察
 
-合计: **1,257,554** 行代码（覆盖前 5 种语言、共 **7423** 个文件）。
+合计: **1,259,193** 行代码（覆盖前 5 种语言、共 **7422** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 1,048,184 | 252,300 | 156,407 | 5906 |
-| Sh | 84,297 | 13,590 | 15,736 | 311 |
-| Cpp | 39,097 | 7,392 | 6,013 | 203 |
+| Java | 1,049,082 | 252,273 | 156,459 | 5905 |
+| Sh | 84,380 | 13,601 | 15,748 | 311 |
+| Cpp | 39,123 | 7,392 | 6,014 | 203 |
 | Svg | 36,688 | 4,396 | 2,162 | 910 |
 | Python | 28,591 | 2,909 | 3,235 | 93 |
 
@@ -30,8 +30,8 @@ x install bazel
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **CI-Tests** (-1/10) — no pull request found
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -43,27 +43,27 @@ x install bazel
 ## 发布
 
 - **最新版本**: `9.3.3` (2026-11-19)
-- **最近提交**: 2026-12-02
+- **最近提交**: 2026-12-03
 - **Release 含资产**: 72 个
 
 ## 流行度
 
-- **Star**: 26,164 · **Fork**: 4,707 · **开放 issue**: 17,696 · **贡献者**: 1,157
+- **Star**: 26,168 · **Fork**: 4,708 · **开放 issue**: 17,712 · **贡献者**: 1,159
 
 ## 累计统计
 
-- **发布数**: 299 · **已合并 PR**: 3111 · **开放 PR**: 594 · **已关闭 issue**: 16108 · **开放 issue**: 1588 · **提交数**: 48379
+- **发布数**: 299 · **已合并 PR**: 3118 · **开放 PR**: 591 · **已关闭 issue**: 16124 · **开放 issue**: 1588 · **提交数**: 48403
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 13 | 125 | 204 | 108 | 162 | 483 |
-| last60d | 2026-10-03 | 25 | 327 | 326 | 328 | 261 | 937 |
-| 90d | 2026-09-03 | 32 | 380 | 400 | 451 | 301 | 1420 |
-| last180d | 2026-06-05 | 40 | 609 | 474 | 825 | 357 | 2283 |
-| 360d | 2025-12-07 | 70 | 950 | 541 | 1473 | 461 | 3466 |
-| last720d | 2024-12-12 | 100 | 1488 | 580 | 2652 | 712 | 6603 |
+| 30d | 2026-11-04 | 12 | 114 | 207 | 96 | 162 | 507 |
+| last60d | 2026-10-05 | 25 | 334 | 317 | 330 | 262 | 961 |
+| 90d | 2026-09-05 | 32 | 383 | 393 | 457 | 303 | 1444 |
+| last180d | 2026-06-07 | 40 | 615 | 471 | 834 | 360 | 2307 |
+| 360d | 2025-12-09 | 70 | 946 | 537 | 1481 | 463 | 3490 |
+| last720d | 2024-12-14 | 100 | 1493 | 577 | 2652 | 711 | 6613 |
 
 ## Release 资产
 
@@ -142,6 +142,19 @@ x install bazel
 | [bazel_nojdk-9.3.3-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.3.3-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/bazel) 上共有 **100** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**31** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `9.3.3` | ✅ latest |
+| Homebrew | `9.3.3` | ✅ latest |
+| Nix unstable | `7.6.0` | 🪦 legacy |
+| Void | `8.3.1` | ⚠️ outdated |
+| Alpine edge | `9.3.3` | ✅ latest |
+| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 bazel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `bazel` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -151,4 +164,4 @@ bazel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:42:33Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:54:38Z._
