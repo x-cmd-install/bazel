@@ -1,9 +1,23 @@
 - repo: homebrew
+  srcname: bazel@8
+  visiblename: bazel@8
+  version: 8.9.0
+  origversion: null
+  status: legacy
+  summary: Google's own build tool
+- repo: homebrew
   srcname: bazel
   visiblename: bazel
   version: 9.3.3
   origversion: null
   status: newest
+  summary: Google's own build tool
+- repo: homebrew
+  srcname: bazel@7
+  visiblename: bazel@7
+  version: 7.7.3
+  origversion: null
+  status: legacy
   summary: Google's own build tool
 - repo: alpine_edge
   subrepo: testing
@@ -246,20 +260,6 @@
     - vishwin@freebsd.org
   categories:
     - devel
-- repo: homebrew
-  srcname: bazel@7
-  visiblename: bazel@7
-  version: 7.7.3
-  origversion: null
-  status: legacy
-  summary: Google's own build tool
-- repo: homebrew
-  srcname: bazel@8
-  visiblename: bazel@8
-  version: 8.9.0
-  origversion: null
-  status: legacy
-  summary: Google's own build tool
 - repo: macports
   srcname: devel/bazel
   binname: bazel
@@ -512,18 +512,6 @@
     - boltzmannrain@gmail.com
   licenses:
     - Apache-2.0
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: bazel0.24
-  visiblename: bazel0.24
-  version: 0.24.1
-  origversion: 0.24.1-bp155.2.12
-  status: legacy
-  summary: Tool for the automation of building and testing of software
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Building
 - repo: nix_stable_26_05
   srcname: bazel
   visiblename: bazel
@@ -800,6 +788,18 @@
     - Development/Tools/Building
 - repo: opensuse_leap_15_5
   subrepo: main/oss
+  srcname: bazel0.24
+  visiblename: bazel0.24
+  version: 0.24.1
+  origversion: 0.24.1-bp155.2.12
+  status: legacy
+  summary: Tool for the automation of building and testing of software
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Building
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
   srcname: bazel0.29
   visiblename: bazel0.29
   version: 0.29.1
@@ -1037,31 +1037,6 @@
     - Apache-2.0
   categories:
     - build-tools
-- repo: wikidata
-  srcname: Q25345982
-  visiblename: Bazel
-  version: 9.3.0
-  origversion: null
-  status: legacy
-  summary: software tool that automates software builds and tests
-  licenses:
-    - Apache License 2.0
-- repo: wikidata
-  srcname: Q25345982
-  visiblename: Bazel
-  version: 9.3.3
-  origversion: null
-  status: newest
-  summary: software tool that automates software builds and tests
-  licenses:
-    - Apache License 2.0
-- repo: xrepo
-  srcname: bazel
-  visiblename: bazel
-  version: 5.0.0
-  origversion: null
-  status: legacy
-  summary: A fast, scalable, multi-language and extensible build system
 - repo: termux
   srcname: bazel
   binname: bazel
@@ -1191,6 +1166,31 @@
     - congdanhqx@gmail.com
   licenses:
     - Apache-2.0
+- repo: wikidata
+  srcname: Q25345982
+  visiblename: Bazel
+  version: 9.3.0
+  origversion: null
+  status: legacy
+  summary: software tool that automates software builds and tests
+  licenses:
+    - Apache License 2.0
+- repo: wikidata
+  srcname: Q25345982
+  visiblename: Bazel
+  version: 9.3.3
+  origversion: null
+  status: newest
+  summary: software tool that automates software builds and tests
+  licenses:
+    - Apache License 2.0
+- repo: xrepo
+  srcname: bazel
+  visiblename: bazel
+  version: 5.0.0
+  origversion: null
+  status: legacy
+  summary: A fast, scalable, multi-language and extensible build system
 - repo: xrepo
   srcname: bazel
   visiblename: bazel
