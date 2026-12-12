@@ -14,15 +14,15 @@ x install bazel
 
 ## Code insight
 
-Total: **1,271,227** lines of code across **7435** files in the top 5 languages.
+Total: **1,273,141** lines of code across **7435** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,057,413 | 253,111 | 157,364 | 5917 |
-| Sh | 84,875 | 13,650 | 15,802 | 311 |
+| Java | 1,058,990 | 253,276 | 157,516 | 5917 |
+| Sh | 84,921 | 13,653 | 15,809 | 311 |
 | Cpp | 39,771 | 7,438 | 6,102 | 204 |
 | Svg | 36,688 | 4,396 | 2,162 | 910 |
-| Python | 29,411 | 2,935 | 3,271 | 93 |
+| Python | 29,702 | 2,939 | 3,285 | 93 |
 
 ## OpenSSF Scorecard
 
@@ -31,8 +31,8 @@ Overall score: **5.4 / 10**
 Lowest-scoring checks:
 
 - **CI-Tests** (-1/10) — no pull request found
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `9.4.0rc1` (2026-11-19)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 26,200 · **Forks**: 4,750 · **Open issues**: 17,772 · **Contributors**: 1,161
+- **Stars**: 26,206 · **Forks**: 4,752 · **Open issues**: 17,779 · **Contributors**: 1,161
 
 ## Totals (cumulative)
 
-- **Releases**: 300 · **Merged PRs**: 3177 · **Open PRs**: 618 · **Closed issues**: 16191 · **Open issues**: 1581 · **Commits**: 48580
+- **Releases**: 300 · **Merged PRs**: 3185 · **Open PRs**: 609 · **Closed issues**: 16212 · **Open issues**: 1567 · **Commits**: 48590
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 10 | 136 | 217 | 95 | 152 | 594 |
-| last60d | 2026-10-12 | 23 | 350 | 339 | 314 | 263 | 1053 |
-| 90d | 2026-09-12 | 33 | 432 | 415 | 493 | 303 | 1504 |
-| last180d | 2026-06-14 | 41 | 659 | 494 | 866 | 357 | 2430 |
-| 360d | 2025-12-16 | 68 | 975 | 560 | 1498 | 460 | 3596 |
-| last720d | 2024-12-21 | 100 | 1542 | 603 | 2669 | 706 | 6750 |
+| 30d | 2026-11-12 | 10 | 143 | 204 | 102 | 141 | 604 |
+| last60d | 2026-10-13 | 23 | 348 | 328 | 334 | 248 | 1063 |
+| 90d | 2026-09-13 | 33 | 440 | 404 | 509 | 290 | 1514 |
+| last180d | 2026-06-15 | 41 | 667 | 484 | 883 | 344 | 2440 |
+| 360d | 2025-12-17 | 67 | 979 | 551 | 1510 | 445 | 3606 |
+| last720d | 2024-12-22 | 100 | 1550 | 594 | 2687 | 692 | 6760 |
 
 ## Release assets
 
@@ -142,19 +142,6 @@ Lowest-scoring checks:
 | [bazel_nojdk-9.3.3-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.3.3-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **100** distros on [repology.org](https://repology.org/project/bazel). **20** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `9.3.3` | ✅ latest |
-| Homebrew | `9.3.3` | ✅ latest |
-| Nix unstable | `7.6.0` | 🪦 legacy |
-| Void | `8.3.1` | ⚠️ outdated |
-| Alpine edge | `9.3.3` | ✅ latest |
-| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bazel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -164,4 +151,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:50:03Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:09:19Z._
