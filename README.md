@@ -14,15 +14,15 @@ x install bazel
 
 ## Code insight
 
-Total: **1,277,804** lines of code across **7425** files in the top 5 languages.
+Total: **1,279,854** lines of code across **7425** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,062,973 | 253,128 | 157,788 | 5907 |
+| Java | 1,065,022 | 253,223 | 157,962 | 5907 |
 | Sh | 85,201 | 13,680 | 15,843 | 311 |
 | Cpp | 39,771 | 7,439 | 6,102 | 204 |
 | Svg | 36,688 | 4,396 | 2,162 | 910 |
-| Python | 29,892 | 2,955 | 3,303 | 93 |
+| Python | 29,893 | 2,955 | 3,302 | 93 |
 
 ## OpenSSF Scorecard
 
@@ -30,8 +30,8 @@ Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **CI-Tests** (-1/10) — no pull request found
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `9.4.0rc1` (2026-11-19)
+- **Latest**: `9.4.0rc2` (2026-11-19)
 - **Last commit**: 2026-12-16
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 26,211 · **Forks**: 4,730 · **Open issues**: 17,820 · **Contributors**: 1,162
+- **Stars**: 26,213 · **Forks**: 4,730 · **Open issues**: 17,825 · **Contributors**: 1,162
 
 ## Totals (cumulative)
 
-- **Releases**: 300 · **Merged PRs**: 3212 · **Open PRs**: 636 · **Closed issues**: 16234 · **Open issues**: 1586 · **Commits**: 48670
+- **Releases**: 301 · **Merged PRs**: 3227 · **Open PRs**: 633 · **Closed issues**: 16241 · **Open issues**: 1584 · **Commits**: 48695
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 9 | 159 | 217 | 95 | 159 | 473 |
-| last60d | 2026-10-17 | 23 | 359 | 346 | 340 | 261 | 1068 |
-| 90d | 2026-09-17 | 32 | 455 | 420 | 516 | 307 | 1456 |
-| last180d | 2026-06-19 | 41 | 676 | 506 | 884 | 363 | 2467 |
-| 360d | 2025-12-21 | 67 | 1002 | 578 | 1517 | 463 | 3664 |
-| last720d | 2024-12-26 | 100 | 1576 | 621 | 2699 | 712 | 6836 |
+| 30d | 2026-11-17 | 10 | 163 | 210 | 96 | 149 | 498 |
+| last60d | 2026-10-18 | 24 | 374 | 342 | 341 | 258 | 1093 |
+| 90d | 2026-09-18 | 32 | 465 | 413 | 517 | 302 | 1481 |
+| last180d | 2026-06-20 | 42 | 691 | 503 | 888 | 361 | 2492 |
+| 360d | 2025-12-22 | 68 | 1014 | 575 | 1519 | 459 | 3689 |
+| last720d | 2024-12-27 | 100 | 1591 | 618 | 2704 | 709 | 6859 |
 
 ## Release assets
 
@@ -151,4 +151,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:32:00Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:59:14Z._
