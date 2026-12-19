@@ -14,12 +14,12 @@ x install bazel
 
 ## Code insight
 
-Total: **1,285,144** lines of code across **7434** files in the top 5 languages.
+Total: **1,286,264** lines of code across **7435** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,068,664 | 253,571 | 158,448 | 5914 |
-| Sh | 85,204 | 13,681 | 15,842 | 311 |
+| Java | 1,069,415 | 253,675 | 158,536 | 5915 |
+| Sh | 85,314 | 13,689 | 15,855 | 311 |
 | Cpp | 39,833 | 7,447 | 6,112 | 204 |
 | Svg | 36,688 | 4,396 | 2,162 | 910 |
 | Python | 31,461 | 3,038 | 3,496 | 95 |
@@ -30,8 +30,8 @@ Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **CI-Tests** (-1/10) — no pull request found
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -42,105 +42,105 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `9.4.0rc2` (2026-11-19)
+- **Latest**: `9.4.0` (2026-12-18)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 26,214 · **Forks**: 4,735 · **Open issues**: 17,839 · **Contributors**: 1,163
+- **Stars**: 26,220 · **Forks**: 4,738 · **Open issues**: 17,844 · **Contributors**: 1,164
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 3230 · **Open PRs**: 637 · **Closed issues**: 16248 · **Open issues**: 1591 · **Commits**: 48721
+- **Releases**: 302 · **Merged PRs**: 3237 · **Open PRs**: 664 · **Closed issues**: 16269 · **Open issues**: 1575 · **Commits**: 48737
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 9 | 154 | 209 | 91 | 157 | 524 |
-| last60d | 2026-10-19 | 24 | 374 | 340 | 339 | 265 | 1119 |
-| 90d | 2026-09-19 | 32 | 468 | 418 | 518 | 313 | 1507 |
-| last180d | 2026-06-21 | 42 | 694 | 508 | 892 | 370 | 2518 |
-| 360d | 2025-12-23 | 68 | 1017 | 580 | 1521 | 468 | 3715 |
-| last720d | 2024-12-28 | 100 | 1594 | 622 | 2708 | 717 | 6883 |
+| 30d | 2026-11-19 | 10 | 159 | 234 | 95 | 147 | 540 |
+| last60d | 2026-10-20 | 25 | 362 | 368 | 338 | 255 | 1135 |
+| 90d | 2026-09-20 | 33 | 475 | 444 | 537 | 301 | 1523 |
+| last180d | 2026-06-22 | 43 | 698 | 532 | 909 | 358 | 2534 |
+| 360d | 2025-12-24 | 69 | 1024 | 607 | 1538 | 456 | 3731 |
+| last720d | 2024-12-29 | 100 | 1601 | 649 | 2727 | 705 | 6899 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [bazel-9.3.3-completion.bash](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.bash) | 555.4 KiB | `other` |
-| [bazel-9.3.3-completion.bash.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.bash.sha256) | 94 B | `other` |
-| [bazel-9.3.3-completion.bash.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.bash.sig) | 566 B | `other` |
-| [bazel-9.3.3-completion.fish](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.fish) | 1.9 MiB | `other` |
-| [bazel-9.3.3-completion.fish.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.fish.sha256) | 94 B | `other` |
-| [bazel-9.3.3-completion.fish.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.fish.sig) | 566 B | `other` |
-| [bazel-9.3.3-completion.zsh](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.zsh) | 10.0 KiB | `other` |
-| [bazel-9.3.3-completion.zsh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.zsh.sha256) | 93 B | `other` |
-| [bazel-9.3.3-completion.zsh.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-completion.zsh.sig) | 566 B | `other` |
-| [bazel-9.3.3-darwin-arm64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-darwin-arm64) | 57.6 MiB | `native/darwin/arm64` |
-| [bazel-9.3.3-darwin-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-darwin-arm64.sha256) | 91 B | `native/darwin/arm64` |
-| [bazel-9.3.3-darwin-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-darwin-arm64.sig) | 566 B | `native/darwin/arm64` |
-| [bazel-9.3.3-darwin-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-darwin-x86_64) | 59.5 MiB | `native/darwin/x64` |
-| [bazel-9.3.3-darwin-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-darwin-x86_64.sha256) | 92 B | `native/darwin/x64` |
-| [bazel-9.3.3-darwin-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-darwin-x86_64.sig) | 566 B | `native/darwin/x64` |
-| [bazel-9.3.3-dist.zip](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-dist.zip) | 211.1 MiB | `other` |
-| [bazel-9.3.3-dist.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-dist.zip.sha256) | 87 B | `other` |
-| [bazel-9.3.3-dist.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-dist.zip.sig) | 566 B | `other` |
-| [bazel-9.3.3-installer-darwin-arm64.sh](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-darwin-arm64.sh) | 50.1 MiB | `native/darwin/arm64` |
-| [bazel-9.3.3-installer-darwin-arm64.sh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-darwin-arm64.sh.sha256) | 104 B | `native/darwin/arm64` |
-| [bazel-9.3.3-installer-darwin-arm64.sh.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-darwin-arm64.sh.sig) | 566 B | `native/darwin/arm64` |
-| [bazel-9.3.3-installer-darwin-x86_64.sh](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-darwin-x86_64.sh) | 51.5 MiB | `native/darwin/x64` |
-| [bazel-9.3.3-installer-darwin-x86_64.sh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-darwin-x86_64.sh.sha256) | 105 B | `native/darwin/x64` |
-| [bazel-9.3.3-installer-darwin-x86_64.sh.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-darwin-x86_64.sh.sig) | 566 B | `native/darwin/x64` |
-| [bazel-9.3.3-installer-linux-x86_64.sh](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-linux-x86_64.sh) | 54.7 MiB | `native/linux/x64` |
-| [bazel-9.3.3-installer-linux-x86_64.sh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-linux-x86_64.sh.sha256) | 104 B | `native/linux/x64` |
-| [bazel-9.3.3-installer-linux-x86_64.sh.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-installer-linux-x86_64.sh.sig) | 566 B | `native/linux/x64` |
-| [bazel-9.3.3-linux-arm64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-arm64) | 60.9 MiB | `native/linux/arm64` |
-| [bazel-9.3.3-linux-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-arm64.sha256) | 90 B | `native/linux/arm64` |
-| [bazel-9.3.3-linux-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-arm64.sig) | 566 B | `native/linux/arm64` |
-| [bazel-9.3.3-linux-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-x86_64) | 62.9 MiB | `native/linux/x64` |
-| [bazel-9.3.3-linux-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-x86_64.sha256) | 91 B | `native/linux/x64` |
-| [bazel-9.3.3-linux-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-linux-x86_64.sig) | 566 B | `native/linux/x64` |
-| [bazel-9.3.3-windows-arm64.exe](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-arm64.exe) | 53.0 MiB | `native/win/arm64` |
-| [bazel-9.3.3-windows-arm64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-arm64.exe.sha256) | 96 B | `native/win/arm64` |
-| [bazel-9.3.3-windows-arm64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-arm64.exe.sig) | 566 B | `native/win/arm64` |
-| [bazel-9.3.3-windows-arm64.zip](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-arm64.zip) | 48.5 MiB | `native/win/arm64` |
-| [bazel-9.3.3-windows-arm64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-arm64.zip.sha256) | 96 B | `native/win/arm64` |
-| [bazel-9.3.3-windows-arm64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-arm64.zip.sig) | 566 B | `native/win/arm64` |
-| [bazel-9.3.3-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.exe) | 54.7 MiB | `native/win/x64` |
-| [bazel-9.3.3-windows-x86_64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.exe.sha256) | 97 B | `native/win/x64` |
-| [bazel-9.3.3-windows-x86_64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.exe.sig) | 566 B | `native/win/x64` |
-| [bazel-9.3.3-windows-x86_64.zip](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.zip) | 50.7 MiB | `native/win/x64` |
-| [bazel-9.3.3-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.zip.sha256) | 97 B | `native/win/x64` |
-| [bazel-9.3.3-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
-| [bazel_9.3.3-linux-x86_64.deb](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_9.3.3-linux-x86_64.deb) | 54.5 MiB | `native/linux/x64` |
-| [bazel_9.3.3-linux-x86_64.deb.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_9.3.3-linux-x86_64.deb.sha256) | 95 B | `native/linux/x64` |
-| [bazel_9.3.3-linux-x86_64.deb.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_9.3.3-linux-x86_64.deb.sig) | 566 B | `native/linux/x64` |
-| [bazel_nojdk-9.3.3-darwin-arm64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-arm64) | 40.3 MiB | `native/darwin/arm64` |
-| [bazel_nojdk-9.3.3-darwin-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-arm64.sha256) | 97 B | `native/darwin/arm64` |
-| [bazel_nojdk-9.3.3-darwin-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-arm64.sig) | 566 B | `native/darwin/arm64` |
-| [bazel_nojdk-9.3.3-darwin-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-x86_64) | 41.3 MiB | `native/darwin/x64` |
-| [bazel_nojdk-9.3.3-darwin-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-x86_64.sha256) | 98 B | `native/darwin/x64` |
-| [bazel_nojdk-9.3.3-darwin-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-x86_64.sig) | 566 B | `native/darwin/x64` |
-| [bazel_nojdk-9.3.3-linux-arm64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-linux-arm64) | 40.2 MiB | `native/linux/arm64` |
-| [bazel_nojdk-9.3.3-linux-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-linux-arm64.sha256) | 96 B | `native/linux/arm64` |
-| [bazel_nojdk-9.3.3-linux-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-linux-arm64.sig) | 566 B | `native/linux/arm64` |
-| [bazel_nojdk-9.3.3-linux-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-linux-x86_64) | 42.0 MiB | `native/linux/x64` |
-| [bazel_nojdk-9.3.3-linux-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-linux-x86_64.sha256) | 97 B | `native/linux/x64` |
-| [bazel_nojdk-9.3.3-linux-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-linux-x86_64.sig) | 566 B | `native/linux/x64` |
-| [bazel_nojdk-9.3.3-windows-arm64.exe](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-arm64.exe) | 36.2 MiB | `native/win/arm64` |
-| [bazel_nojdk-9.3.3-windows-arm64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-arm64.exe.sha256) | 102 B | `native/win/arm64` |
-| [bazel_nojdk-9.3.3-windows-arm64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-arm64.exe.sig) | 566 B | `native/win/arm64` |
-| [bazel_nojdk-9.3.3-windows-arm64.zip](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-arm64.zip) | 31.8 MiB | `native/win/arm64` |
-| [bazel_nojdk-9.3.3-windows-arm64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-arm64.zip.sha256) | 102 B | `native/win/arm64` |
-| [bazel_nojdk-9.3.3-windows-arm64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-arm64.zip.sig) | 566 B | `native/win/arm64` |
-| [bazel_nojdk-9.3.3-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.exe) | 36.0 MiB | `native/win/x64` |
-| [bazel_nojdk-9.3.3-windows-x86_64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.exe.sha256) | 103 B | `native/win/x64` |
-| [bazel_nojdk-9.3.3-windows-x86_64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.exe.sig) | 566 B | `native/win/x64` |
-| [bazel_nojdk-9.3.3-windows-x86_64.zip](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip) | 32.0 MiB | `native/win/x64` |
-| [bazel_nojdk-9.3.3-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
-| [bazel_nojdk-9.3.3-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
+| [bazel-9.4.0-completion.bash](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.bash) | 557.2 KiB | `other` |
+| [bazel-9.4.0-completion.bash.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.bash.sha256) | 94 B | `other` |
+| [bazel-9.4.0-completion.bash.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.bash.sig) | 566 B | `other` |
+| [bazel-9.4.0-completion.fish](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.fish) | 1.9 MiB | `other` |
+| [bazel-9.4.0-completion.fish.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.fish.sha256) | 94 B | `other` |
+| [bazel-9.4.0-completion.fish.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.fish.sig) | 566 B | `other` |
+| [bazel-9.4.0-completion.zsh](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.zsh) | 10.0 KiB | `other` |
+| [bazel-9.4.0-completion.zsh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.zsh.sha256) | 93 B | `other` |
+| [bazel-9.4.0-completion.zsh.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-completion.zsh.sig) | 566 B | `other` |
+| [bazel-9.4.0-darwin-arm64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-arm64) | 57.7 MiB | `native/darwin/arm64` |
+| [bazel-9.4.0-darwin-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-arm64.sha256) | 91 B | `native/darwin/arm64` |
+| [bazel-9.4.0-darwin-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-arm64.sig) | 566 B | `native/darwin/arm64` |
+| [bazel-9.4.0-darwin-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-x86_64) | 59.7 MiB | `native/darwin/x64` |
+| [bazel-9.4.0-darwin-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-x86_64.sha256) | 92 B | `native/darwin/x64` |
+| [bazel-9.4.0-darwin-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-x86_64.sig) | 566 B | `native/darwin/x64` |
+| [bazel-9.4.0-dist.zip](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-dist.zip) | 211.1 MiB | `other` |
+| [bazel-9.4.0-dist.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-dist.zip.sha256) | 87 B | `other` |
+| [bazel-9.4.0-dist.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-dist.zip.sig) | 566 B | `other` |
+| [bazel-9.4.0-installer-darwin-arm64.sh](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-darwin-arm64.sh) | 50.2 MiB | `native/darwin/arm64` |
+| [bazel-9.4.0-installer-darwin-arm64.sh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-darwin-arm64.sh.sha256) | 104 B | `native/darwin/arm64` |
+| [bazel-9.4.0-installer-darwin-arm64.sh.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-darwin-arm64.sh.sig) | 566 B | `native/darwin/arm64` |
+| [bazel-9.4.0-installer-darwin-x86_64.sh](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-darwin-x86_64.sh) | 51.7 MiB | `native/darwin/x64` |
+| [bazel-9.4.0-installer-darwin-x86_64.sh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-darwin-x86_64.sh.sha256) | 105 B | `native/darwin/x64` |
+| [bazel-9.4.0-installer-darwin-x86_64.sh.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-darwin-x86_64.sh.sig) | 566 B | `native/darwin/x64` |
+| [bazel-9.4.0-installer-linux-x86_64.sh](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-linux-x86_64.sh) | 54.8 MiB | `native/linux/x64` |
+| [bazel-9.4.0-installer-linux-x86_64.sh.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-linux-x86_64.sh.sha256) | 104 B | `native/linux/x64` |
+| [bazel-9.4.0-installer-linux-x86_64.sh.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-installer-linux-x86_64.sh.sig) | 566 B | `native/linux/x64` |
+| [bazel-9.4.0-linux-arm64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-arm64) | 61.0 MiB | `native/linux/arm64` |
+| [bazel-9.4.0-linux-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-arm64.sha256) | 90 B | `native/linux/arm64` |
+| [bazel-9.4.0-linux-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-arm64.sig) | 566 B | `native/linux/arm64` |
+| [bazel-9.4.0-linux-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-x86_64) | 63.1 MiB | `native/linux/x64` |
+| [bazel-9.4.0-linux-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-x86_64.sha256) | 91 B | `native/linux/x64` |
+| [bazel-9.4.0-linux-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-x86_64.sig) | 566 B | `native/linux/x64` |
+| [bazel-9.4.0-windows-arm64.exe](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.exe) | 53.1 MiB | `native/win/arm64` |
+| [bazel-9.4.0-windows-arm64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.exe.sha256) | 96 B | `native/win/arm64` |
+| [bazel-9.4.0-windows-arm64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.exe.sig) | 566 B | `native/win/arm64` |
+| [bazel-9.4.0-windows-arm64.zip](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.zip) | 48.6 MiB | `native/win/arm64` |
+| [bazel-9.4.0-windows-arm64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.zip.sha256) | 96 B | `native/win/arm64` |
+| [bazel-9.4.0-windows-arm64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.zip.sig) | 566 B | `native/win/arm64` |
+| [bazel-9.4.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.exe) | 54.8 MiB | `native/win/x64` |
+| [bazel-9.4.0-windows-x86_64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.exe.sha256) | 97 B | `native/win/x64` |
+| [bazel-9.4.0-windows-x86_64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.exe.sig) | 566 B | `native/win/x64` |
+| [bazel-9.4.0-windows-x86_64.zip](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.zip) | 50.8 MiB | `native/win/x64` |
+| [bazel-9.4.0-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.zip.sha256) | 97 B | `native/win/x64` |
+| [bazel-9.4.0-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
+| [bazel_9.4.0-linux-x86_64.deb](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_9.4.0-linux-x86_64.deb) | 54.6 MiB | `native/linux/x64` |
+| [bazel_9.4.0-linux-x86_64.deb.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_9.4.0-linux-x86_64.deb.sha256) | 95 B | `native/linux/x64` |
+| [bazel_9.4.0-linux-x86_64.deb.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_9.4.0-linux-x86_64.deb.sig) | 566 B | `native/linux/x64` |
+| [bazel_nojdk-9.4.0-darwin-arm64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-arm64) | 40.4 MiB | `native/darwin/arm64` |
+| [bazel_nojdk-9.4.0-darwin-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-arm64.sha256) | 97 B | `native/darwin/arm64` |
+| [bazel_nojdk-9.4.0-darwin-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-arm64.sig) | 566 B | `native/darwin/arm64` |
+| [bazel_nojdk-9.4.0-darwin-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-x86_64) | 41.4 MiB | `native/darwin/x64` |
+| [bazel_nojdk-9.4.0-darwin-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-x86_64.sha256) | 98 B | `native/darwin/x64` |
+| [bazel_nojdk-9.4.0-darwin-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-x86_64.sig) | 566 B | `native/darwin/x64` |
+| [bazel_nojdk-9.4.0-linux-arm64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-arm64) | 40.3 MiB | `native/linux/arm64` |
+| [bazel_nojdk-9.4.0-linux-arm64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-arm64.sha256) | 96 B | `native/linux/arm64` |
+| [bazel_nojdk-9.4.0-linux-arm64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-arm64.sig) | 566 B | `native/linux/arm64` |
+| [bazel_nojdk-9.4.0-linux-x86_64](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-x86_64) | 42.1 MiB | `native/linux/x64` |
+| [bazel_nojdk-9.4.0-linux-x86_64.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-x86_64.sha256) | 97 B | `native/linux/x64` |
+| [bazel_nojdk-9.4.0-linux-x86_64.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-x86_64.sig) | 566 B | `native/linux/x64` |
+| [bazel_nojdk-9.4.0-windows-arm64.exe](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-arm64.exe) | 36.3 MiB | `native/win/arm64` |
+| [bazel_nojdk-9.4.0-windows-arm64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-arm64.exe.sha256) | 102 B | `native/win/arm64` |
+| [bazel_nojdk-9.4.0-windows-arm64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-arm64.exe.sig) | 566 B | `native/win/arm64` |
+| [bazel_nojdk-9.4.0-windows-arm64.zip](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-arm64.zip) | 31.9 MiB | `native/win/arm64` |
+| [bazel_nojdk-9.4.0-windows-arm64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-arm64.zip.sha256) | 102 B | `native/win/arm64` |
+| [bazel_nojdk-9.4.0-windows-arm64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-arm64.zip.sig) | 566 B | `native/win/arm64` |
+| [bazel_nojdk-9.4.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.exe) | 36.1 MiB | `native/win/x64` |
+| [bazel_nojdk-9.4.0-windows-x86_64.exe.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.exe.sha256) | 103 B | `native/win/x64` |
+| [bazel_nojdk-9.4.0-windows-x86_64.exe.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.exe.sig) | 566 B | `native/win/x64` |
+| [bazel_nojdk-9.4.0-windows-x86_64.zip](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip) | 32.2 MiB | `native/win/x64` |
+| [bazel_nojdk-9.4.0-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
+| [bazel_nojdk-9.4.0-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
 ## Improve this data
 
@@ -151,4 +151,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:42:34Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:37:33Z._
