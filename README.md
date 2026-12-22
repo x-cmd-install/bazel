@@ -14,15 +14,15 @@ x install bazel
 
 ## Code insight
 
-Total: **1,286,264** lines of code across **7435** files in the top 5 languages.
+Total: **1,292,227** lines of code across **7458** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,069,415 | 253,675 | 158,536 | 5915 |
-| Sh | 85,314 | 13,689 | 15,855 | 311 |
+| Java | 1,072,170 | 253,864 | 158,914 | 5915 |
+| Sh | 85,345 | 13,702 | 15,856 | 311 |
 | Cpp | 39,833 | 7,447 | 6,112 | 204 |
-| Svg | 36,688 | 4,396 | 2,162 | 910 |
-| Python | 31,461 | 3,038 | 3,496 | 95 |
+| Svg | 37,781 | 4,604 | 2,162 | 933 |
+| Python | 31,509 | 3,039 | 3,499 | 95 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `9.4.0` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 26,230 · **Forks**: 4,738 · **Open issues**: 17,873 · **Contributors**: 1,164
+- **Stars**: 26,233 · **Forks**: 4,739 · **Open issues**: 17,879 · **Contributors**: 1,164
 
 ## Totals (cumulative)
 
-- **Releases**: 302 · **Merged PRs**: 3237 · **Open PRs**: 755 · **Closed issues**: 16271 · **Open issues**: 1602 · **Commits**: 48737
+- **Releases**: 302 · **Merged PRs**: 3252 · **Open PRs**: 771 · **Closed issues**: 16286 · **Open issues**: 1593 · **Commits**: 48754
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 154 | 321 | 85 | 171 | 451 |
-| last60d | 2026-10-22 | 21 | 342 | 458 | 314 | 271 | 990 |
-| 90d | 2026-09-22 | 33 | 465 | 530 | 525 | 326 | 1413 |
-| last180d | 2026-06-24 | 43 | 691 | 619 | 897 | 383 | 2458 |
-| 360d | 2025-12-26 | 69 | 1024 | 699 | 1534 | 482 | 3729 |
-| last720d | 2024-12-31 | 100 | 1601 | 741 | 2728 | 729 | 6899 |
+| 30d | 2026-11-22 | 3 | 167 | 337 | 92 | 168 | 468 |
+| last60d | 2026-10-23 | 19 | 345 | 469 | 312 | 256 | 1007 |
+| 90d | 2026-09-23 | 31 | 479 | 544 | 534 | 317 | 1430 |
+| last180d | 2026-06-25 | 43 | 703 | 635 | 904 | 375 | 2475 |
+| 360d | 2025-12-27 | 69 | 1039 | 716 | 1547 | 475 | 3746 |
+| last720d | 2025-01-01 | 100 | 1615 | 757 | 2741 | 722 | 6916 |
 
 ## Release assets
 
@@ -142,6 +142,19 @@ Lowest-scoring checks:
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **100** distros on [repology.org](https://repology.org/project/bazel). **13** are ✅ on the latest upstream release, **38** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `9.4.0` | ✅ latest |
+| Homebrew | `9.4.0` | ✅ latest |
+| Nix unstable | `7.6.0` | 🪦 legacy |
+| Void | `8.3.1` | ⚠️ outdated |
+| Alpine edge | `9.4.0` | ✅ latest |
+| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bazel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -151,4 +164,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:00:36Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:30Z._
