@@ -1,6 +1,30 @@
 - repo: conancenter
   srcname: bazel
   visiblename: bazel
+  version: 7.0.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: bazel
+  visiblename: bazel
+  version: 6.5.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: bazel
+  visiblename: bazel
+  version: 6.2.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: bazel
+  visiblename: bazel
+  version: 5.4.1
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: bazel
+  visiblename: bazel
   version: 4.2.4
   origversion: null
   status: legacy
@@ -10,25 +34,52 @@
   version: 4.0.0
   origversion: null
   status: legacy
-- repo: aur
-  srcname: bazel3-bin
-  binname: bazel3-bin
-  visiblename: bazel3-bin
-  version: 3.7.2
-  origversion: 3.7.2-1
-  status: outdated
-  summary: Build and test software of any size, quickly and reliably.
-  maintainers:
-    - fallback-mnt-aur@repology
+- repo: scoop
+  subrepo: main
+  binname: bazel
+  visiblename: bazel
+  version: 9.4.0
+  origversion: null
+  status: newest
   licenses:
-    - Apache
+    - Apache-2.0
+- repo: chocolatey
+  binname: bazel
+  visiblename: bazel (Install)
+  version: 9.4.0
+  origversion: null
+  status: newest
+  summary: Correct, reproducible, fast builds for everyone
+- repo: chromebrew
+  srcname: bazel
+  visiblename: bazel
+  version: 9.4.0
+  origversion: null
+  status: newest
+  summary: a fast, scalable, multi-language and extensible build system
+  licenses:
+    - Apache-2.0
+- repo: conancenter
+  srcname: bazel
+  visiblename: bazel
+  version: 7.2.1
+  origversion: null
+  status: outdated
+- repo: baulk
+  srcname: bazel
+  binname: bazel
+  visiblename: bazel
+  version: 9.4.0
+  origversion: null
+  status: newest
+  summary: A fast, scalable, multi-language and extensible build system.
 - repo: alpine_edge
   subrepo: testing
   srcname: bazel
   binname: bazel
   visiblename: bazel
-  version: 9.3.3
-  origversion: 9.3.3-r0
+  version: 9.4.0
+  origversion: 9.4.0-r0
   status: newest
   summary: Bazel is an open-source build and test tool
   maintainers:
@@ -40,8 +91,8 @@
   srcname: bazel
   binname: bazel-bash-completion
   visiblename: bazel-bash-completion
-  version: 9.3.3
-  origversion: 9.3.3-r0
+  version: 9.4.0
+  origversion: 9.4.0-r0
   status: newest
   summary: Bash completions for bazel
   maintainers:
@@ -96,12 +147,24 @@
   srcname: bazel
   binname: bazel
   visiblename: bazel
-  version: 9.3.3
-  origversion: 9.3.3-1
+  version: 9.4.0
+  origversion: 9.4.0-1
   status: newest
   summary: Correct, reproducible, and fast builds for everyone
   licenses:
     - Apache-2.0
+- repo: aur
+  srcname: bazel3-bin
+  binname: bazel3-bin
+  visiblename: bazel3-bin
+  version: 3.7.2
+  origversion: 3.7.2-1
+  status: outdated
+  summary: Build and test software of any size, quickly and reliably.
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - Apache
 - repo: artix
   subrepo: world
   srcname: bazel
@@ -109,79 +172,8 @@
   visiblename: bazel
   version: 9.3.3
   origversion: 9.3.3-1
-  status: newest
+  status: outdated
   summary: Correct, reproducible, and fast builds for everyone
-  licenses:
-    - Apache-2.0
-- repo: baulk
-  srcname: bazel
-  binname: bazel
-  visiblename: bazel
-  version: 9.3.3
-  origversion: null
-  status: newest
-  summary: A fast, scalable, multi-language and extensible build system.
-- repo: chocolatey
-  binname: bazel
-  visiblename: bazel (Install)
-  version: 9.3.2
-  origversion: null
-  status: outdated
-  summary: Correct, reproducible, fast builds for everyone
-- repo: chromebrew
-  srcname: bazel
-  visiblename: bazel
-  version: 9.3.3
-  origversion: null
-  status: newest
-  summary: a fast, scalable, multi-language and extensible build system
-  licenses:
-    - Apache-2.0
-- repo: conancenter
-  srcname: bazel
-  visiblename: bazel
-  version: 7.2.1
-  origversion: null
-  status: outdated
-- repo: conancenter
-  srcname: bazel
-  visiblename: bazel
-  version: 7.0.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: bazel
-  visiblename: bazel
-  version: 6.5.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: bazel
-  visiblename: bazel
-  version: 6.2.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: bazel
-  visiblename: bazel
-  version: 5.4.1
-  origversion: null
-  status: legacy
-- repo: nix_stable_24_05
-  srcname: bazel
-  visiblename: bazel
-  version: 6.5.0
-  origversion: null
-  status: legacy
-  summary: Build tool that builds code quickly and reliably
-  maintainers:
-    - mboes@tweag.net
-    - uri@canva.com
-    - claudio.bley@gmail.com
-    - ole6edev@gmail.com
-    - groodt@gmail.com
-    - andreash87@gmx.ch
-    - yves.stan.lecornec@tweag.io
   licenses:
     - Apache-2.0
 - repo: exherbo
@@ -220,6 +212,23 @@
     - yuri@freebsd.org
   categories:
     - devel
+- repo: nix_stable_24_11
+  srcname: bazel
+  visiblename: bazel
+  version: 6.5.0
+  origversion: null
+  status: legacy
+  summary: Build tool that builds code quickly and reliably
+  maintainers:
+    - mboes@tweag.net
+    - uri@canva.com
+    - claudio.bley@gmail.com
+    - ole6edev@gmail.com
+    - groodt@gmail.com
+    - andreash87@gmx.ch
+    - yves.stan.lecornec@tweag.io
+  licenses:
+    - Apache-2.0
 - repo: freebsd
   srcname: devel/bazel8
   binname: bazel8
@@ -236,8 +245,8 @@
   srcname: devel/bazel9
   binname: bazel9
   visiblename: devel/bazel9
-  version: 9.3.3
-  origversion: 9.3.3_2
+  version: 9.4.0
+  origversion: null
   status: newest
   summary: Fast and correct build system (LTS 9)
   maintainers:
@@ -259,7 +268,7 @@
 - repo: homebrew
   srcname: bazel
   visiblename: bazel
-  version: 9.3.3
+  version: 9.4.0
   origversion: null
   status: newest
   summary: Google's own build tool
@@ -281,7 +290,7 @@
   srcname: devel/bazel
   binname: bazel
   visiblename: bazel
-  version: 9.3.3
+  version: 9.4.0
   origversion: null
   status: newest
   summary: A tool for automating builds and tests.
@@ -312,8 +321,8 @@
   srcname: bazel
   binname: bazel
   visiblename: bazel
-  version: 9.3.2
-  origversion: 9.3.2-1
+  version: 9.3.3
+  origversion: 9.3.3-1
   status: outdated
   summary: Correct, reproducible, and fast builds for everyone
   licenses:
@@ -325,7 +334,7 @@
   visiblename: bazel
   version: 9.3.3
   origversion: 9.3.3-1
-  status: newest
+  status: outdated
   summary: Correct, reproducible, and fast builds for everyone
   licenses:
     - Apache-2.0
@@ -334,10 +343,27 @@
   srcname: bazel
   binname: bazel
   visiblename: bazel
-  version: 9.3.3
-  origversion: 9.3.3-1
+  version: 9.4.0
+  origversion: 9.4.0-1
   status: newest
   summary: Correct, reproducible, and fast builds for everyone
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: bazel
+  visiblename: bazel
+  version: 6.5.0
+  origversion: null
+  status: legacy
+  summary: Build tool that builds code quickly and reliably
+  maintainers:
+    - mboes@tweag.net
+    - uri@canva.com
+    - claudio.bley@gmail.com
+    - ole6edev@gmail.com
+    - groodt@gmail.com
+    - andreash87@gmx.ch
+    - yves.stan.lecornec@tweag.io
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_05
@@ -374,23 +400,13 @@
     - yves.stan.lecornec@tweag.io
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
+- repo: xrepo
   srcname: bazel
   visiblename: bazel
-  version: 6.5.0
+  version: 5.0.0
   origversion: null
   status: legacy
-  summary: Build tool that builds code quickly and reliably
-  maintainers:
-    - mboes@tweag.net
-    - uri@canva.com
-    - claudio.bley@gmail.com
-    - ole6edev@gmail.com
-    - groodt@gmail.com
-    - andreash87@gmx.ch
-    - yves.stan.lecornec@tweag.io
-  licenses:
-    - Apache-2.0
+  summary: A fast, scalable, multi-language and extensible build system
 - repo: nix_stable_24_11
   srcname: bazel_5
   visiblename: bazel
@@ -459,6 +475,16 @@
     - yves.stan.lecornec@tweag.io
   licenses:
     - Apache-2.0
+- repo: slackbuilds
+  srcname: development/bazel
+  visiblename: development/bazel
+  version: 9.2.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - kvngncrlsn@gmail.com
+  categories:
+    - development
 - repo: nix_stable_25_05
   srcname: bazel_7
   visiblename: bazel
@@ -540,19 +566,6 @@
     - boltzmannrain@gmail.com
   licenses:
     - Apache-2.0
-- repo: openeuler_22_03_lts_sp3
-  srcname: bazel
-  binnames:
-    - bazel
-  visiblename: bazel
-  version: 5.1.1
-  origversion: 5.1.1-0.oe2203sp3
-  status: outdated
-  summary: Correct, reproducible, and fast builds for everyone.
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Unspecified
 - repo: nix_stable_26_05
   srcname: bazel_8
   visiblename: bazel
@@ -677,7 +690,7 @@
   visiblename: bazel
   version: 9.3.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Build tool that builds code quickly and reliably
   maintainers:
     - claudio.bley@gmail.com
@@ -697,6 +710,19 @@
     - ports@openbsd.org
   categories:
     - devel
+- repo: openeuler_22_03_lts_sp3
+  srcname: bazel
+  binnames:
+    - bazel
+  visiblename: bazel
+  version: 5.1.1
+  origversion: 5.1.1-0.oe2203sp3
+  status: outdated
+  summary: Correct, reproducible, and fast builds for everyone.
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Unspecified
 - repo: openeuler_22_03_lts_sp4
   srcname: bazel
   binnames:
@@ -762,6 +788,18 @@
     - Apache License 2.0
   categories:
     - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/backports
+  srcname: bazel6
+  visiblename: bazel6
+  version: 6.1.2
+  origversion: 6.1.2-bp155.2.1
+  status: outdated
+  summary: Tool for the automation of building and testing of software
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Building
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: bazel
@@ -841,18 +879,6 @@
   version: 3.4.1
   origversion: 3.4.1-bp155.2.13
   status: legacy
-  summary: Tool for the automation of building and testing of software
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Building
-- repo: opensuse_leap_15_5
-  subrepo: updates/backports
-  srcname: bazel6
-  visiblename: bazel6
-  version: 6.1.2
-  origversion: 6.1.2-bp155.2.1
-  status: outdated
   summary: Tool for the automation of building and testing of software
   licenses:
     - Apache-2.0
@@ -963,7 +989,7 @@
     - bazel8-debugsource
   visiblename: bazel8
   version: 8.4.1
-  origversion: 8.4.1-1.5
+  origversion: 8.4.1-1.6
   status: outdated
   summary: Tool for the automation of building and testing of software
   licenses:
@@ -1006,25 +1032,6 @@
     - ryoon@netbsd.org
   categories:
     - devel
-- repo: scoop
-  subrepo: main
-  binname: bazel
-  visiblename: bazel
-  version: 9.3.3
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
-- repo: slackbuilds
-  srcname: development/bazel
-  visiblename: development/bazel
-  version: 9.2.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - kvngncrlsn@gmail.com
-  categories:
-    - development
 - repo: spack
   srcname: bazel
   visiblename: bazel
@@ -1041,7 +1048,7 @@
   srcname: bazel
   binname: bazel
   visiblename: bazel
-  version: 9.3.3
+  version: 9.4.0
   origversion: null
   status: newest
   summary: Correct, reproducible, and fast builds for everyone
@@ -1091,7 +1098,7 @@
   srcname: bazel9
   binname: bazel9
   visiblename: bazel9
-  version: 9.3.3
+  version: 9.4.0
   origversion: null
   status: newest
   summary: Correct, reproducible, and fast builds for everyone (Version 9)
@@ -1103,7 +1110,7 @@
   visiblename: bazel
   version: 9.3.3
   origversion: 9.3.3-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Build and test software of any size, quickly and reliably
   maintainers:
     - cypress@fyralabs.com
@@ -1117,7 +1124,7 @@
   visiblename: bazel
   version: 9.3.3
   origversion: 9.3.3-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Build and test software of any size, quickly and reliably
   maintainers:
     - cypress@fyralabs.com
@@ -1131,7 +1138,7 @@
   visiblename: bazel-bash-completion
   version: 9.3.3
   origversion: 9.3.3-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Bash completion for bazel
   maintainers:
     - cypress@fyralabs.com
@@ -1145,7 +1152,7 @@
   visiblename: bazel-zsh-completion
   version: 9.3.3
   origversion: 9.3.3-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Zsh completion for bazel
   maintainers:
     - cypress@fyralabs.com
@@ -1180,17 +1187,10 @@
   visiblename: Bazel
   version: 9.3.3
   origversion: null
-  status: newest
+  status: outdated
   summary: software tool that automates software builds and tests
   licenses:
     - Apache License 2.0
-- repo: xrepo
-  srcname: bazel
-  visiblename: bazel
-  version: 5.0.0
-  origversion: null
-  status: legacy
-  summary: A fast, scalable, multi-language and extensible build system
 - repo: xrepo
   srcname: bazel
   visiblename: bazel
