@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,242 · **Forks**: 4,746 · **Open issues**: 17,980 · **Contributors**: 1,164
+- **Stars**: 26,246 · **Forks**: 4,749 · **Open issues**: 17,986 · **Contributors**: 1,164
 
 ## Totals (cumulative)
 
-- **Releases**: 303 · **Merged PRs**: 3286 · **Open PRs**: 839 · **Closed issues**: 16312 · **Open issues**: 1668 · **Commits**: 48767
+- **Releases**: 303 · **Merged PRs**: 3286 · **Open PRs**: 871 · **Closed issues**: 16319 · **Open issues**: 1667 · **Commits**: 48767
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 179 | 392 | 96 | 243 | 481 |
-| last60d | 2026-10-26 | 19 | 368 | 526 | 306 | 323 | 1020 |
-| 90d | 2026-09-26 | 30 | 513 | 604 | 546 | 385 | 1443 |
-| last180d | 2026-06-28 | 43 | 729 | 702 | 918 | 449 | 2488 |
-| 360d | 2025-12-30 | 70 | 1071 | 784 | 1569 | 551 | 3759 |
-| last720d | 2025-01-04 | 100 | 1646 | 825 | 2762 | 796 | 6915 |
+| 30d | 2026-11-26 | 4 | 171 | 420 | 96 | 244 | 481 |
+| last60d | 2026-10-27 | 19 | 360 | 546 | 305 | 320 | 1020 |
+| 90d | 2026-09-27 | 30 | 513 | 635 | 550 | 386 | 1443 |
+| last180d | 2026-06-29 | 43 | 726 | 734 | 917 | 449 | 2488 |
+| 360d | 2025-12-31 | 70 | 1071 | 815 | 1571 | 552 | 3759 |
+| last720d | 2025-01-05 | 100 | 1646 | 857 | 2768 | 795 | 6914 |
 
 ## Release assets
 
@@ -142,19 +142,6 @@ Lowest-scoring checks:
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **99** distros on [repology.org](https://repology.org/project/bazel). **19** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `9.4.0` | ✅ latest |
-| Homebrew | `9.4.0` | ✅ latest |
-| Nix unstable | `7.6.0` | 🪦 legacy |
-| Void | `8.3.1` | ⚠️ outdated |
-| Alpine edge | `9.4.0` | ✅ latest |
-| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bazel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -164,4 +151,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:37:01Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:21:48Z._

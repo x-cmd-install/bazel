@@ -48,22 +48,22 @@ x install bazel
 
 ## 流行度
 
-- **Star**: 26,242 · **Fork**: 4,746 · **开放 issue**: 17,980 · **贡献者**: 1,164
+- **Star**: 26,246 · **Fork**: 4,749 · **开放 issue**: 17,986 · **贡献者**: 1,164
 
 ## 累计统计
 
-- **发布数**: 303 · **已合并 PR**: 3286 · **开放 PR**: 839 · **已关闭 issue**: 16312 · **开放 issue**: 1668 · **提交数**: 48767
+- **发布数**: 303 · **已合并 PR**: 3286 · **开放 PR**: 871 · **已关闭 issue**: 16319 · **开放 issue**: 1667 · **提交数**: 48767
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 179 | 392 | 96 | 243 | 481 |
-| last60d | 2026-10-26 | 19 | 368 | 526 | 306 | 323 | 1020 |
-| 90d | 2026-09-26 | 30 | 513 | 604 | 546 | 385 | 1443 |
-| last180d | 2026-06-28 | 43 | 729 | 702 | 918 | 449 | 2488 |
-| 360d | 2025-12-30 | 70 | 1071 | 784 | 1569 | 551 | 3759 |
-| last720d | 2025-01-04 | 100 | 1646 | 825 | 2762 | 796 | 6915 |
+| 30d | 2026-11-26 | 4 | 171 | 420 | 96 | 244 | 481 |
+| last60d | 2026-10-27 | 19 | 360 | 546 | 305 | 320 | 1020 |
+| 90d | 2026-09-27 | 30 | 513 | 635 | 550 | 386 | 1443 |
+| last180d | 2026-06-29 | 43 | 726 | 734 | 917 | 449 | 2488 |
+| 360d | 2025-12-31 | 70 | 1071 | 815 | 1571 | 552 | 3759 |
+| last720d | 2025-01-05 | 100 | 1646 | 857 | 2768 | 795 | 6914 |
 
 ## Release 资产
 
@@ -142,19 +142,6 @@ x install bazel
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/bazel) 上共有 **99** 个发行版报告此项目。**19** 个 ✅ 已是最新上游版本，**32** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `9.4.0` | ✅ latest |
-| Homebrew | `9.4.0` | ✅ latest |
-| Nix unstable | `7.6.0` | 🪦 legacy |
-| Void | `8.3.1` | ⚠️ outdated |
-| Alpine edge | `9.4.0` | ✅ latest |
-| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 bazel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `bazel` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -164,4 +151,4 @@ bazel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:37:02Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:21:51Z._
