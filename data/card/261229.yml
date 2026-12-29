@@ -1,0 +1,269 @@
+about:
+  description: "a fast, scalable, multi-language and extensible build system"
+  license: Apache-2.0
+  homepage: https://bazel.build
+  head: e80d688
+  archived: false
+  latestVersion: "10.0.0rc5"
+  latestRelease: "9.4.0"
+  latestPrerelease: "10.0.0rc5"
+  collectedAt: 2026-12-29T07:30:30Z
+timeline:
+  created: 2014-06-12
+  lastCommit: 2026-12-29
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-18
+  lastPrerelease: 2026-12-23
+popularity:
+  star: 26268
+  watcher: 590
+  fork: 4754
+  release: 303
+  contributor: 1164
+  pullRequest: 14726
+  issue: 18007
+language:
+  Java: 51496296
+  Python: 4587178
+  Shell: 3549263
+  C++: 1975099
+  Rust: 308511
+  HTML: 30366
+  Starlark: 27455
+  C: 20678
+  PowerShell: 15431
+  Objective-C: 10817
+  jq: 4441
+  Objective-C++: 1043
+  Batchfile: 710
+  Go Template: 591
+  Makefile: 248
+totalBytes: 62028127
+recent:
+  last30d:
+    since: 2026-11-29
+    release: 4
+    mergedPR: 178
+    openPR: 454
+    closedIssue: 89
+    openIssue: 260
+    commit: 361
+  last60d:
+    since: 2026-10-30
+    release: 17
+    mergedPR: 310
+    openPR: 585
+    closedIssue: 270
+    openIssue: 332
+    commit: 925
+  last90d:
+    since: 2026-09-30
+    release: 30
+    mergedPR: 514
+    openPR: 671
+    closedIssue: 534
+    openIssue: 403
+    commit: 1363
+  last180d:
+    since: 2026-07-02
+    release: 43
+    mergedPR: 733
+    openPR: 769
+    closedIssue: 899
+    openIssue: 467
+    commit: 2461
+  last360d:
+    since: 2026-01-03
+    release: 70
+    mergedPR: 1080
+    openPR: 853
+    closedIssue: 1565
+    openIssue: 572
+    commit: 3724
+  last720d:
+    since: 2025-01-08
+    release: 100
+    mergedPR: 1645
+    openPR: 896
+    closedIssue: 2754
+    openIssue: 811
+    commit: 6900
+total:
+  release: 303
+  mergedPR: 3295
+  openPR: 910
+  closedIssue: 16321
+  openIssue: 1686
+  commit: 48769
+---
+path: /home/runner/.x-repo/github.com/bazelbuild/bazel
+collectedAt: 2026-12-29T07:31:33Z
+loc:
+  Java:
+    code: 1072310
+    comments: 253878
+    blanks: 158937
+    files: 5915
+  Sh:
+    code: 85394
+    comments: 13703
+    blanks: 15864
+    files: 311
+  Cpp:
+    code: 39833
+    comments: 7447
+    blanks: 6112
+    files: 204
+  Svg:
+    code: 37781
+    comments: 4604
+    blanks: 2162
+    files: 933
+  Python:
+    code: 31550
+    comments: 3050
+    blanks: 3508
+    files: 96
+  Rust:
+    code: 5596
+    comments: 892
+    blanks: 779
+    files: 34
+  CHeader:
+    code: 4770
+    comments: 3131
+    blanks: 1521
+    files: 88
+  Protobuf:
+    code: 4593
+    comments: 6561
+    blanks: 1752
+    files: 51
+  Json:
+    code: 3073
+    comments: 0
+    blanks: 0
+    files: 2
+  Velocity:
+    code: 1887
+    comments: 0
+    blanks: 222
+    files: 14
+  Bash:
+    code: 1104
+    comments: 632
+    blanks: 187
+    files: 6
+  Html:
+    code: 1009
+    comments: 0
+    blanks: 101
+    files: 59
+  Prolog:
+    code: 727
+    comments: 180
+    blanks: 287
+    files: 12
+  Xml:
+    code: 714
+    comments: 134
+    blanks: 178
+    files: 23
+  Css:
+    code: 623
+    comments: 18
+    blanks: 137
+    files: 2
+  PowerShell:
+    code: 374
+    comments: 65
+    blanks: 59
+    files: 7
+  CppHeader:
+    code: 362
+    comments: 22
+    blanks: 20
+    files: 1
+  ObjectiveC:
+    code: 225
+    comments: 55
+    blanks: 25
+    files: 1
+  Bitbake:
+    code: 165
+    comments: 24
+    blanks: 28
+    files: 2
+  WebAssembly:
+    code: 93
+    comments: 21
+    blanks: 19
+    files: 1
+  Makefile:
+    code: 56
+    comments: 11
+    blanks: 31
+    files: 2
+  Yaml:
+    code: 49
+    comments: 0
+    blanks: 6
+    files: 1
+  C:
+    code: 41
+    comments: 41
+    blanks: 5
+    files: 3
+  RPMSpecfile:
+    code: 35
+    comments: 0
+    blanks: 10
+    files: 1
+  Go:
+    code: 31
+    comments: 1
+    blanks: 7
+    files: 1
+  Toml:
+    code: 28
+    comments: 1
+    blanks: 2
+    files: 2
+  Batch:
+    code: 17
+    comments: 32
+    blanks: 10
+    files: 4
+  ForgeConfig:
+    code: 8
+    comments: 0
+    blanks: 0
+    files: 1
+  ModuleDef:
+    code: 8
+    comments: 2
+    blanks: 0
+    files: 2
+  ObjectiveCpp:
+    code: 1
+    comments: 22
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 30249
+    blanks: 4531
+    files: 60
+  Text:
+    code: 0
+    comments: 2054
+    blanks: 349
+    files: 74
+total:
+  code: 1292492
+  comments: 327461
+  blanks: 196938
+  files: 7914
+---
+
+---
