@@ -14,11 +14,11 @@ x install bazel
 
 ## Code insight
 
-Total: **1,293,004** lines of code across **7460** files in the top 5 languages.
+Total: **1,293,032** lines of code across **7460** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,072,857 | 253,955 | 159,037 | 5916 |
+| Java | 1,072,885 | 253,956 | 159,041 | 5916 |
 | Sh | 85,394 | 13,703 | 15,864 | 311 |
 | Cpp | 39,833 | 7,447 | 6,112 | 204 |
 | Svg | 37,781 | 4,604 | 2,162 | 933 |
@@ -30,9 +30,9 @@ Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **CI-Tests** (-1/10) — no pull request found
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `10.0.0rc5` (2026-12-18)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 26,272 · **Forks**: 4,755 · **Open issues**: 18,027 · **Contributors**: 1,164
+- **Stars**: 26,275 · **Forks**: 4,756 · **Open issues**: 18,038 · **Contributors**: 1,165
 
 ## Totals (cumulative)
 
-- **Releases**: 303 · **Merged PRs**: 3306 · **Open PRs**: 916 · **Closed issues**: 16323 · **Open issues**: 1704 · **Commits**: 48774
+- **Releases**: 303 · **Merged PRs**: 3310 · **Open PRs**: 919 · **Closed issues**: 16324 · **Open issues**: 1714 · **Commits**: 48775
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 4 | 183 | 454 | 86 | 275 | 366 |
-| last60d | 2026-10-31 | 17 | 321 | 591 | 271 | 350 | 930 |
-| 90d | 2026-10-01 | 30 | 523 | 675 | 530 | 420 | 1368 |
-| last180d | 2026-07-03 | 43 | 743 | 774 | 898 | 485 | 2466 |
-| 360d | 2026-01-04 | 70 | 1091 | 859 | 1567 | 590 | 3729 |
-| last720d | 2025-01-09 | 100 | 1650 | 902 | 2748 | 829 | 6896 |
+| 30d | 2026-12-01 | 4 | 181 | 455 | 78 | 283 | 367 |
+| last60d | 2026-11-01 | 17 | 325 | 590 | 270 | 359 | 931 |
+| 90d | 2026-10-02 | 29 | 526 | 674 | 516 | 426 | 1369 |
+| last180d | 2026-07-04 | 43 | 747 | 777 | 898 | 495 | 2467 |
+| 360d | 2026-01-05 | 70 | 1088 | 861 | 1561 | 599 | 3730 |
+| last720d | 2025-01-10 | 100 | 1651 | 905 | 2742 | 838 | 6892 |
 
 ## Release assets
 
@@ -142,6 +142,19 @@ Lowest-scoring checks:
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sha256](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
 | [bazel_nojdk-9.4.0-windows-x86_64.zip.sig](https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-windows-x86_64.zip.sig) | 566 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **99** distros on [repology.org](https://repology.org/project/bazel). **19** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `9.4.0` | ✅ latest |
+| Homebrew | `9.4.0` | ✅ latest |
+| Nix unstable | `7.6.0` | 🪦 legacy |
+| Void | `8.3.1` | ⚠️ outdated |
+| Alpine edge | `9.4.0` | ✅ latest |
+| openSUSE Tumbleweed | `8.4.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bazel` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -151,4 +164,4 @@ Install metadata for bazel lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:57:56Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:58:48Z._
