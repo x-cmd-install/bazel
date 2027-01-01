@@ -31,8 +31,8 @@ x install bazel
 评分最低的几项:
 
 - **CI-Tests** (-1/10) — no pull request found
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install bazel
 
 ## 流行度
 
-- **Star**: 26,275 · **Fork**: 4,756 · **开放 issue**: 18,038 · **贡献者**: 1,165
+- **Star**: 26,275 · **Fork**: 4,757 · **开放 issue**: 18,055 · **贡献者**: 1,165
 
 ## 累计统计
 
-- **发布数**: 303 · **已合并 PR**: 3310 · **开放 PR**: 919 · **已关闭 issue**: 16324 · **开放 issue**: 1714 · **提交数**: 48775
+- **发布数**: 303 · **已合并 PR**: 3312 · **开放 PR**: 936 · **已关闭 issue**: 16324 · **开放 issue**: 1731 · **提交数**: 48775
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 181 | 455 | 78 | 283 | 367 |
-| last60d | 2026-11-01 | 17 | 325 | 590 | 270 | 359 | 931 |
-| 90d | 2026-10-02 | 29 | 526 | 674 | 516 | 426 | 1369 |
-| last180d | 2026-07-04 | 43 | 747 | 777 | 898 | 495 | 2467 |
-| 360d | 2026-01-05 | 70 | 1088 | 861 | 1561 | 599 | 3730 |
-| last720d | 2025-01-10 | 100 | 1651 | 905 | 2742 | 838 | 6892 |
+| 30d | 2026-12-02 | 4 | 174 | 463 | 68 | 294 | 367 |
+| last60d | 2026-11-02 | 17 | 320 | 602 | 262 | 370 | 931 |
+| 90d | 2026-10-03 | 29 | 528 | 684 | 509 | 442 | 1369 |
+| last180d | 2026-07-05 | 43 | 749 | 793 | 897 | 512 | 2467 |
+| 360d | 2026-01-06 | 70 | 1089 | 878 | 1559 | 616 | 3730 |
+| last720d | 2025-01-11 | 100 | 1653 | 922 | 2741 | 854 | 6879 |
 
 ## Release 资产
 
@@ -149,7 +149,7 @@ x install bazel
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
 | Arch | `9.4.0` | ✅ latest |
-| Homebrew | `9.4.0` | ✅ latest |
+| Homebrew | `8.9.0` | 🪦 legacy |
 | Nix unstable | `7.6.0` | 🪦 legacy |
 | Void | `8.3.1` | ⚠️ outdated |
 | Alpine edge | `9.4.0` | ✅ latest |
@@ -164,4 +164,4 @@ bazel 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:58:49Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:22:18Z._
